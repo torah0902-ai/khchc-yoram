@@ -311,5 +311,5 @@ function tPlace(){var T=document.getElementById('today');T.style.top=document.qu
 function tOpen(i){tShow(i==null?TNOW:i);document.getElementById('today').hidden=false;tPlace()}
 function tClose(){document.getElementById('today').hidden=true}
 function tMonth(){var x=WK[TI];tClose();var a=document.getElementById('w'+x.w);if(a)toEl(a)}
-addEventListener('resize',tPlace);if(!location.hash.slice(1))tOpen();setTimeout(tPlace,300);setTimeout(tPlace,1500);
+addEventListener('resize',tPlace);tOpen();setTimeout(tPlace,300);setTimeout(tPlace,1500);
 </script></body></html>
